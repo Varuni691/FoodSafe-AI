@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 12
+names: ['apron', 'cockroach', 'gloves', 'hairnet', 'lizard', 'mask_weared_incorrect', 'no_apron', 'no_gloves', 'no_hairnet', 'rat', 'with_mask', 'without_mask']
+
+roboflow:
+  workspace: safety-food-system
+  project: safety-food
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/safety-food-system/safety-food/dataset/3

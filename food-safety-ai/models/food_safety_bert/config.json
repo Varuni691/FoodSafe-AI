@@ -1,0 +1,40 @@
+{
+  "_name_or_path": "prajjwal1/bert-tiny",
+  "architectures": [
+    "BertForSequenceClassification"
+  ],
+  "attention_probs_dropout_prob": 0.1,
+  "classifier_dropout": null,
+  "hidden_act": "gelu",
+  "hidden_dropout_prob": 0.1,
+  "hidden_size": 128,
+  "id2label": {
+    "0": "IMPROPER_WASTE",
+    "1": "MISSING_PPE",
+    "2": "OTHER",
+    "3": "POOR_HANDLING",
+    "4": "UNCOVERED_FOOD"
+  },
+  "initializer_range": 0.02,
+  "intermediate_size": 512,
+  "label2id": {
+    "IMPROPER_WASTE": 0,
+    "MISSING_PPE": 1,
+    "OTHER": 2,
+    "POOR_HANDLING": 3,
+    "UNCOVERED_FOOD": 4
+  },
+  "layer_norm_eps": 1e-12,
+  "max_position_embeddings": 512,
+  "model_type": "bert",
+  "num_attention_heads": 2,
+  "num_hidden_layers": 2,
+  "pad_token_id": 0,
+  "position_embedding_type": "absolute",
+  "problem_type": "single_label_classification",
+  "torch_dtype": "float32",
+  "transformers_version": "4.46.3",
+  "type_vocab_size": 2,
+  "use_cache": true,
+  "vocab_size": 30522
+}

@@ -1,0 +1,7 @@
+{
+    "IMPROPER_WASTE": 0,
+    "MISSING_PPE": 1,
+    "OTHER": 2,
+    "POOR_HANDLING": 3,
+    "UNCOVERED_FOOD": 4
+}

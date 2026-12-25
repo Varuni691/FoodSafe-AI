@@ -1,0 +1,111 @@
+feature,mean_absolute_shap
+categorical__inspection_type_Cycle Inspection / Initial Inspection,1.4994087
+numeric__critical_violation_count,0.6145062
+numeric__violation_count,0.41499877
+categorical__inspection_type_Pre-permit (Operational) / Initial Inspection,0.2179917
+categorical__inspection_type_Cycle Inspection / Re-inspection,0.11451173
+numeric__inspection_year,0.08337279
+categorical__inspection_type_Cycle Inspection / Reopening Inspection,0.058001276
+numeric__inspection_month,0.047653317
+categorical__inspection_type_Pre-permit (Operational) / Re-inspection,0.038266566
+numeric__non_critical_violation_count,0.02606519
+categorical__cuisine_Latin American,0.012776573
+categorical__borough_Manhattan,0.012046587
+categorical__inspection_type_Pre-permit (Operational) / Reopening Inspection,0.011528546
+categorical__cuisine_Coffee/Tea,0.011459698
+categorical__cuisine_Pizza,0.011371929
+categorical__borough_Bronx,0.010023439
+categorical__cuisine_Japanese,0.0098386835
+categorical__cuisine_Donuts,0.00966974
+categorical__cuisine_American,0.008833056
+categorical__cuisine_Chinese,0.0083867675
+categorical__cuisine_Italian,0.00715983
+categorical__cuisine_Caribbean,0.00699816
+categorical__borough_Brooklyn,0.0067710076
+categorical__borough_Queens,0.0060527367
+categorical__cuisine_Mexican,0.0048583755
+categorical__cuisine_Spanish,0.0034291127
+categorical__cuisine_Chicken,0.0034185525
+categorical__cuisine_New American,0.0032015382
+categorical__cuisine_Sandwiches,0.0030206903
+categorical__cuisine_Steakhouse,0.0026473573
+categorical__cuisine_Bakery Products/Desserts,0.0026367966
+categorical__cuisine_Middle Eastern,0.002296354
+categorical__cuisine_Bangladeshi,0.0020299163
+categorical__cuisine_French,0.001987264
+categorical__borough_Staten Island,0.001944466
+categorical__cuisine_Pakistani,0.0018096705
+categorical__cuisine_Korean,0.0017950068
+categorical__cuisine_Seafood,0.0017584487
+categorical__cuisine_Irish,0.0016000395
+categorical__cuisine_Bagels/Pretzels,0.0015270571
+categorical__cuisine_Frozen Desserts,0.0014303555
+categorical__cuisine_Soul Food,0.0013818166
+"categorical__cuisine_Juice, Smoothies, Fruit Salads",0.0013191217
+categorical__cuisine_Indian,0.0013059712
+categorical__cuisine_Mediterranean,0.0012923586
+categorical__cuisine_Jewish/Kosher,0.0012510687
+categorical__cuisine_Asian/Asian Fusion,0.0011240086
+categorical__cuisine_Other,0.0011076911
+categorical__cuisine_Salads,0.0010408802
+categorical__cuisine_Greek,0.00091325404
+categorical__cuisine_African,0.0008674672
+categorical__cuisine_German,0.0007833816
+categorical__borough_0,0.00069856853
+categorical__cuisine_Tex-Mex,0.0005793316
+categorical__cuisine_Hotdogs,0.0005109116
+categorical__cuisine_Filipino,0.0004991801
+categorical__cuisine_Creole,0.00047849957
+categorical__cuisine_Hamburgers,0.0004697542
+categorical__cuisine_Eastern European,0.00043519508
+categorical__cuisine_Thai,0.00043422153
+categorical__cuisine_Continental,0.00042433917
+categorical__cuisine_Chinese/Japanese,0.00038460534
+categorical__cuisine_Brazilian,0.00033617
+categorical__cuisine_Turkish,0.00033029713
+categorical__cuisine_Fusion,0.0003170468
+categorical__cuisine_Australian,0.00029513307
+categorical__cuisine_Vegetarian,0.0002866712
+categorical__cuisine_Vegan,0.0002816835
+categorical__cuisine_Peruvian,0.0002607308
+categorical__cuisine_Tapas,0.000240533
+categorical__cuisine_Pancakes/Waffles,0.00017351442
+categorical__cuisine_Soups/Salads/Sandwiches,0.0001136178
+categorical__cuisine_Ethiopian,0.00011211082
+categorical__cuisine_Southeast Asian,0.000104841565
+categorical__cuisine_Barbecue,9.755697e-05
+categorical__cuisine_Bottled Beverages,9.0313246e-05
+categorical__cuisine_Chinese/Cuban,7.379453e-05
+categorical__cuisine_Hotdogs/Pretzels,6.478023e-05
+categorical__cuisine_Sandwiches/Salads/Mixed Buffet,3.7983787e-05
+categorical__cuisine_New French,2.9897445e-05
+categorical__cuisine_Scandinavian,2.341128e-05
+categorical__cuisine_Russian,2.1971238e-05
+categorical__cuisine_Hawaiian,2.0559684e-05
+categorical__cuisine_English,1.7290511e-05
+categorical__cuisine_Polish,1.5457654e-05
+categorical__cuisine_Czech,0.0
+categorical__cuisine_Basque,0.0
+categorical__cuisine_Afghan,0.0
+categorical__cuisine_Armenian,0.0
+categorical__cuisine_Egyptian,0.0
+categorical__cuisine_Californian,0.0
+categorical__cuisine_Cajun,0.0
+categorical__cuisine_Chimichurri,0.0
+categorical__cuisine_Chilean,0.0
+categorical__cuisine_Fruits/Vegetables,0.0
+categorical__cuisine_Creole/Cajun,0.0
+categorical__cuisine_Portuguese,0.0
+categorical__cuisine_Nuts/Confectionary,0.0
+categorical__cuisine_Moroccan,0.0
+categorical__cuisine_Indonesian,0.0
+categorical__cuisine_Haute Cuisine,0.0
+categorical__cuisine_Lebanese,0.0
+categorical__cuisine_Iranian,0.0
+categorical__cuisine_Polynesian,0.0
+categorical__cuisine_Not Listed/Not Applicable,0.0
+categorical__cuisine_Soups,0.0
+categorical__cuisine_Southwestern,0.0
+categorical__inspection_type_Pre-permit (Operational) / Compliance Inspection,0.0
+categorical__inspection_type_Administrative Miscellaneous / Re-inspection,0.0
+categorical__inspection_type_Calorie Posting / Initial Inspection,0.0

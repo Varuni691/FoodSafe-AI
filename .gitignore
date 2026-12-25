@@ -1,0 +1,74 @@
+﻿# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Java / Spring Boot
+**/target/
+**/build/
+**/.gradle/
+**/HELP.md
+**/application.properties
+
+# Frontend
+**/node_modules/
+**/dist/
+**/dist-ssr/
+**/*.local
+
+# Python
+**/venv/
+**/.venv/
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+**/.ipynb_checkpoints/
+
+# Logs and temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Private uploads and evidence
+food-safety-backend/uploads/
+food-safety-backend/security/
+
+# Training outputs and archives
+food-safety-ai/training_archives/
+food-safety-ai/training_output/
+
+# Editor settings
+.vscode/
+.idea/
+
+# AI datasets and test images
+food-safety-ai/datasets/
+food-safety-ai/test/
+
+# Generated structure reports
+food-safety-ai/ai-folder-structure.txt
+food-safety-ai/ai-structure.txt
+
+# Temporary backend files
+food-safety-backend/spring-error.txt
+food-safety-backend/test-evidence.png
+food-safety-backend/fake-image.png
+
+# Local food image datasets and downloaded references
+/Bread/
+/fruit/
+/meat/
+/sweet/
+/Vegetable/
+/healthydfood/
+/food spoilage - Google Search_files/
+/food spoilage - Google Search.html
+/fresh vegetables food image.jpg
+/rawmeat.jpg
+/vendor-1-qr.png
+
+# IDE modernization helper files
+.github/
